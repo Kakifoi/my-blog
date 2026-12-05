@@ -21,9 +21,12 @@ Amazonの定期おトク便には、家にあまり残っていなさそうな�
 <div class="product-card">
   <span class="pr-label">PR</span>
   <div class="product-inner">
+    <a href="https://www.amazon.co.jp/dp/B0HB312XJF?th=1&amp;linkCode=ll2&amp;tag=kakifoi-blog-22&amp;linkId=b0fc21b0c26d9eba3471ee097428837e&amp;ref_=as_li_ss_tl" class="product-img-link" target="_blank" rel="nofollow sponsored noopener">
+      <img src="https://m.media-amazon.com/images/I/71qmNN7VnYL._AC_SL1500_.jpg" alt="ルックプラス バスタブクレンジング ハード洗浄 シトラスの香り 詰め替え1,650mLのパッケージ" class="product-img" width="130" height="130" loading="lazy" decoding="async" />
+    </a>
     <div class="product-info">
       <p class="product-name">ルックプラス バスタブクレンジング ハード洗浄</p>
-      <p class="product-desc-text">シトラスの香り。浴槽掃除に使うスプレーの、1,650mL入りの詰め替え。</p>
+      <p class="product-desc-text">シトラスの香りの詰め替え、1,650mL。使い始めてから赤カビが減った気がして、今も使い続けている。</p>
       <div class="btn-group">
         <a href="https://www.amazon.co.jp/dp/B0HB312XJF?th=1&amp;linkCode=ll2&amp;tag=kakifoi-blog-22&amp;linkId=b0fc21b0c26d9eba3471ee097428837e&amp;ref_=as_li_ss_tl" class="btn-amazon" target="_blank" rel="nofollow sponsored noopener">Amazonで価格を見る</a>
         <a href="https://hb.afl.rakuten.co.jp/hgc/39881198.5dba11f4.39881199.0eb4a102/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25AB%25E3%2583%2583%25E3%2582%25AF%25E3%2583%2597%25E3%2583%25A9%25E3%2582%25B9%2520%25E3%2583%2590%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%2596%25E3%2582%25AF%25E3%2583%25AC%25E3%2583%25B3%25E3%2582%25B8%25E3%2583%25B3%25E3%2582%25B0%2520%25E3%2583%258F%25E3%2583%25BC%25E3%2583%2589%25E6%25B4%2597%25E6%25B5%2584%25201650ml%2520%25E3%2582%25B7%25E3%2583%2588%25E3%2583%25A9%25E3%2582%25B9%2F&amp;link_type=hybrid_url&amp;ut=eyJwYWdlIjoidXJsIiwidHlwZSI6Imh5YnJpZF91cmwiLCJjb2wiOjF9" class="btn-rakuten" target="_blank" rel="nofollow sponsored noopener">楽天で同じ容量を探す</a>
@@ -35,9 +38,12 @@ Amazonの定期おトク便には、家にあまり残っていなさそうな�
 <div class="product-card">
   <span class="pr-label">PR</span>
   <div class="product-inner">
+    <a href="https://www.amazon.co.jp/dp/B0HGB2V83D?th=1&amp;linkCode=ll2&amp;tag=kakifoi-blog-22&amp;linkId=dc776363e83bbcade761e22a1abee6b1&amp;ref_=as_li_ss_tl" class="product-img-link" target="_blank" rel="nofollow sponsored noopener">
+      <img src="https://m.media-amazon.com/images/I/71JudxjIzmL._AC_SL1003_.jpg" alt="バブ 5種類の香りお楽しみBOX バラエティ 60錠のパッケージ" class="product-img" width="130" height="130" loading="lazy" decoding="async" />
+    </a>
     <div class="product-info">
       <p class="product-name">バブ 5種類の香りお楽しみBOX バラエティ 60錠</p>
-      <p class="product-desc-text">5種類の香りが入った60錠の箱。1回1錠で、毎日使うなら約2か月分。</p>
+      <p class="product-desc-text">5種類の香りが入った60錠。子どもたちも喜ぶし、妻は毎日のお風呂で香りを楽しみたいようだ。うちでは1日30円くらいで、コスパもいいと思う。</p>
       <div class="btn-group">
         <a href="https://www.amazon.co.jp/dp/B0HGB2V83D?th=1&amp;linkCode=ll2&amp;tag=kakifoi-blog-22&amp;linkId=dc776363e83bbcade761e22a1abee6b1&amp;ref_=as_li_ss_tl" class="btn-amazon" target="_blank" rel="nofollow sponsored noopener">Amazonで価格を見る</a>
         <a href="https://hb.afl.rakuten.co.jp/hgc/39881198.5dba11f4.39881199.0eb4a102/?pc=https%3A%2F%2Fproduct.rakuten.co.jp%2Fproduct%2F-%2F23887c0bfeb8694da223f1d7cb219b58%2F&amp;link_type=hybrid_url&amp;ut=eyJwYWdlIjoidXJsIiwidHlwZSI6Imh5YnJpZF91cmwiLCJjb2wiOjF9" class="btn-rakuten" target="_blank" rel="nofollow sponsored noopener">楽天で価格を比べる</a>
