@@ -2,6 +2,8 @@
 title: 'Mac miniからゲームPCへ。右上のホットコーナーで画面を消す'
 description: 'Mac miniとWindowsのゲームPCでモニターを共用している。ゲームを始める前にスクリーンセーバーを眺めていた俺が、画面右上のホットコーナーを試してみた。'
 pubDate: 2026-12-04
+heroImage: '/images/mac-mini-hot-corner-hero.jpg'
+heroImageAlt: 'モニターの右上にあるポインタと三日月、Mac miniとマウスのイラスト'
 category: 'ガジェット・テクノロジー'
 tags: ['Mac mini', 'モニター']
 ---
