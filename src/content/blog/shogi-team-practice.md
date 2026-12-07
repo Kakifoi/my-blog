@@ -2,6 +2,8 @@
 title: '団体戦の前に、同じチームの小学生と将棋を二局'
 description: '将棋の東部団体戦を前に、同じチームで出る小学生と籠原体育館で平手を二局。対局後の感想戦と、帰宅して棋譜を並べ直したときの話。'
 pubDate: 2026-12-03
+heroImage: '/images/shogi-team-practice-hero.jpg'
+heroImageAlt: '室内のテーブルに置いた将棋盤と駒。奥に対局時計が見える'
 category: 'ゲーム・エンタメ'
 tags: ['将棋', '友人', '熊谷']
 ---
