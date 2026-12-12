@@ -52,6 +52,7 @@ Amazonの定期おトク便には、家の在庫が少なそうな日用品か�
       <div class="btn-group">
         <a href="https://www.amazon.co.jp/dp/B0HGB2V83D?th=1&amp;linkCode=ll2&amp;tag=kakifoi-blog-22&amp;linkId=dc776363e83bbcade761e22a1abee6b1&amp;ref_=as_li_ss_tl" class="btn-amazon" target="_blank" rel="nofollow sponsored noopener">Amazonで価格を見る</a>
         <a href="https://hb.afl.rakuten.co.jp/hgc/39881198.5dba11f4.39881199.0eb4a102/?pc=https%3A%2F%2Fproduct.rakuten.co.jp%2Fproduct%2F-%2F23887c0bfeb8694da223f1d7cb219b58%2F&amp;link_type=hybrid_url&amp;ut=eyJwYWdlIjoidXJsIiwidHlwZSI6Imh5YnJpZF91cmwiLCJjb2wiOjF9" class="btn-rakuten" target="_blank" rel="nofollow sponsored noopener">楽天で価格を比べる</a>
+        <a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769589&amp;pid=892609898&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%2F4901301472823%2F0%2F" target="_blank" rel="nofollow sponsored noopener" class="btn-yahoo"><img src="//ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3769589&pid=892609898" height="1" width="0" border="0">Yahoo!で見る</a>
       </div>
     </div>
   </div>
