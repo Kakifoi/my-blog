@@ -48,6 +48,7 @@ tags: ['ジョギング', '買い物']
       <div class="btn-group">
         <a href="https://www.amazon.co.jp/dp/B09N3N5C18?th=1&amp;psc=1&amp;linkCode=ll2&amp;tag=kakifoi-blog-22&amp;linkId=9094fb115f84aa41a51c12a0747aeb35&amp;ref_=as_li_ss_tl" target="_blank" rel="nofollow sponsored noopener" class="btn-amazon">Amazonで見る</a>
         <a href="https://hb.afl.rakuten.co.jp/hgc/39881198.5dba11f4.39881199.0eb4a102/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FGW4138%2F&amp;link_type=hybrid_url&amp;ut=eyJwYWdlIjoidXJsIiwidHlwZSI6Imh5YnJpZF91cmwiLCJjb2wiOjF9" target="_blank" rel="nofollow sponsored noopener" class="btn-rakuten">楽天で同じ型番を探す</a>
+        <a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769589&amp;pid=892609898&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%2FGW4138%2F0%2F" target="_blank" rel="nofollow sponsored noopener" class="btn-yahoo"><img src="//ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3769589&pid=892609898" height="1" width="0" border="0">Yahoo!で同じ型番を探す</a>
       </div>
     </div>
   </div>

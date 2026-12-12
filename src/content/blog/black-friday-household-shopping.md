@@ -34,6 +34,7 @@ Amazonの定期おトク便には、家の在庫が少なそうな日用品か�
       <div class="btn-group">
         <a href="https://www.amazon.co.jp/dp/B0HB312XJF?th=1&amp;linkCode=ll2&amp;tag=kakifoi-blog-22&amp;linkId=b0fc21b0c26d9eba3471ee097428837e&amp;ref_=as_li_ss_tl" class="btn-amazon" target="_blank" rel="nofollow sponsored noopener">Amazonで価格を見る</a>
         <a href="https://hb.afl.rakuten.co.jp/hgc/39881198.5dba11f4.39881199.0eb4a102/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25AB%25E3%2583%2583%25E3%2582%25AF%25E3%2583%2597%25E3%2583%25A9%25E3%2582%25B9%2520%25E3%2583%2590%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%2596%25E3%2582%25AF%25E3%2583%25AC%25E3%2583%25B3%25E3%2582%25B8%25E3%2583%25B3%25E3%2582%25B0%2520%25E3%2583%258F%25E3%2583%25BC%25E3%2583%2589%25E6%25B4%2597%25E6%25B5%2584%25201650ml%2520%25E3%2582%25B7%25E3%2583%2588%25E3%2583%25A9%25E3%2582%25B9%2F&amp;link_type=hybrid_url&amp;ut=eyJwYWdlIjoidXJsIiwidHlwZSI6Imh5YnJpZF91cmwiLCJjb2wiOjF9" class="btn-rakuten" target="_blank" rel="nofollow sponsored noopener">楽天で同じ容量を探す</a>
+        <a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769589&amp;pid=892609898&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%2F4903301385226%2F0%2F" target="_blank" rel="nofollow sponsored noopener" class="btn-yahoo"><img src="//ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3769589&pid=892609898" height="1" width="0" border="0">Yahoo!で同じ容量を探す</a>
       </div>
     </div>
   </div>
