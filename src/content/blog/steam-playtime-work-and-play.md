@@ -30,9 +30,21 @@ Steamを見たら、直近2週間のプレイ時間が70時間を超えていた
 
 ![ナイトレインの戦いの記録。連続勝利数（深層）に50と表示されている](/images/steam-playtime-work-and-play-record.jpg)
 
+[6月に初めて深度5で遊んだとき](https://kakifoi.net/blog/nightreign-kumagaya/)、行き先は仲間にお任せ。俺はその後ろに引っ付いていって、何度も一撃でやられた。そのときのことをブログにこう書いていた。
+
+> だから俺は完全にピクミン。
+
 最近は、自分がバームクーヘンになることがほとんどなくなった。ナイトレインでは、倒れると頭の上に丸い瀕死ゲージが出る。あの見た目を、バームクーヘンと呼ぶことがある。繰り返し倒れてゲージが3本までたまると、味方が起こすのも大変だ。（[公式の救助ガイド](https://nightreign.eldenring.jp/gameplay.html)）
 
-あるとき、味方二人がそろってバームクーヘンになった。俺が使っている「鉄の目」の弓で、ボスの相手をしながら二人分のゲージを削り切るのは、俺にはほぼ無理だ。その試合では、残っていたボスのHPを一人で削り切って勝てた。戦いが終わって、味方からジェスチャーでお辞儀や拍手をもらった。あれは嬉しかった。
+あるとき、味方二人がそろってバームクーヘンになった。
+
+ついていく相手がいない。
+
+俺が使っている「鉄の目」の弓で、ボスの相手をしながら二人分のゲージを削り切るのは、俺にはほぼ無理だ。
+
+で、そのとき俺が一人で削り切ったのは、ボスの残りのHPの方だった。
+
+戦いが終わって、味方からジェスチャーでお辞儀や拍手をもらった。あれは嬉しかった。
 
 前は、周りに助けてもらうことが多かった。最近はこういう試合もあって、自分が助ける側に回れることも増えてきたかな、と感じる。
 
@@ -40,7 +52,11 @@ Steamを見たら、直近2週間のプレイ時間が70時間を超えていた
 
 YouTubeでナイトレインの配信を見れば、俺よりずっとうまい人がいる。まだまだ及ばないなと思う。じゃあ俺はどこを目指してるんだろうと考えると、自分でもよくわからない。
 
-マラソンでも、気になるのは自分の前のタイムだ。プロのランナーがどれだけ速く走るかはすごいと思うし、自分のタイムが縮めば、それはそれで嬉しい。自己満足と言えばそうなんだけど、前の自分より一つできることが増えると嬉しい。趣味って、こういうことだよなと思う。
+マラソンでも、気になるのは自分の前のタイムだ。今年の2月は深谷の10kmで55分を切れた。そうなると、来年は50分を切りたい。自己満足と言えばそうなんだけど、前の自分より一つできることが増えると嬉しい。趣味って、こういうことだよなと思う。
+
+そういえば、[今度の深谷の大会](https://kakifoi.net/blog/fukaya-marathon-entry/)も、友人のLINEでエントリー開始を知って、申し込みは別の友人にお願いしたんだった。
+
+俺、走る前からピクミンじゃん。
 
 ## 📚 稼ぐことと、時間の使い方を考え始めた
 
@@ -48,11 +64,29 @@ YouTubeでナイトレインの配信を見れば、俺よりずっとうまい�
 
 当時の俺にとって、働くといえば会社勤め。会社に入ったら、60歳か70歳くらいまで働くもんだと思っていた。投資はギャンブルみたいな感覚だった。
 
-本を読むようになって、ヤマゲンさんこと山崎元さんと、水瀬ケンイチさんの『ほったらかし投資術』などでインデックス投資を覚えた。両学長の発信をきっかけに自分でも副業を実践していくうちに、働き方の見え方も変わってきた。（[朝日新聞出版の書籍紹介](https://publications.asahi.com/product/12175.html)）
+本を読むようになって、ヤマゲンさんこと山崎元さんと、水瀬ケンイチさんの『ほったらかし投資術』などでインデックス投資を覚えた。両学長の発信をきっかけに自分でも副業を実践していくうちに、働き方の見え方も変わってきた。（[朝日新聞出版の書籍紹介（第3版）](https://publications.asahi.com/product/23441.html)）
 
 不動産や資産運用なんかも含めて、お金の作り方はいろいろあると知った。貯蓄がある程度できて、資産運用も組み合わせれば、毎月の仕事で稼ぐ必要のある額も変わってくる。
 
 自分でも少しずつ実践してきて、いまは仕事と遊びのバランスが取れてきた気がする。必要なお金と自分で使える時間が、両方あるのが俺にはちょうどいい。
+
+<div class="product-card">
+  <span class="pr-label">PR</span>
+  <div class="product-inner">
+    <a href="https://www.amazon.co.jp/dp/4022951672?&amp;linkCode=ll2&amp;tag=kakifoi-blog-22&amp;linkId=44d18a7ae6bda0e2de7faae688db4069&amp;ref_=as_li_ss_tl" target="_blank" rel="nofollow sponsored noopener" class="product-img-link">
+      <img src="https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71PLX+hY8SL._SL1500_.jpg" alt="『全面改訂 第3版 ほったらかし投資術』の表紙" class="product-img" loading="lazy" />
+    </a>
+    <div class="product-info">
+      <p class="product-name">全面改訂 第3版 ほったらかし投資術</p>
+      <p class="product-desc-text">山崎元・水瀬ケンイチ 著（朝日新書・紙の本）</p>
+      <div class="btn-group">
+        <a href="https://www.amazon.co.jp/dp/4022951672?&amp;linkCode=ll2&amp;tag=kakifoi-blog-22&amp;linkId=44d18a7ae6bda0e2de7faae688db4069&amp;ref_=as_li_ss_tl" target="_blank" rel="nofollow sponsored noopener" class="btn-amazon">Amazonで見る</a>
+        <a href="https://hb.afl.rakuten.co.jp/hgc/39881198.5dba11f4.39881199.0eb4a102/?pc=https%3A%2F%2Fproduct.rakuten.co.jp%2Fproduct%2F-%2F906c45456a421f6d32d5aa711742f9df%2F&amp;link_type=hybrid_url&amp;ut=eyJwYWdlIjoidXJsIiwidHlwZSI6Imh5YnJpZF91cmwiLCJjb2wiOjF9" target="_blank" rel="nofollow sponsored noopener" class="btn-rakuten">楽天で見る</a>
+        <a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769589&amp;pid=892609898&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%2F9784022951670%2F0%2F" target="_blank" rel="nofollow sponsored noopener" class="btn-yahoo"><img src="//ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3769589&pid=892609898" height="1" width="0" border="0">Yahoo!で見る</a>
+      </div>
+    </div>
+  </div>
+</div>
 
 ## 📔 ブログと決算で振り返る一年
 
