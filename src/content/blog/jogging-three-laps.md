@@ -24,6 +24,24 @@ heroImageAlt: '冬の公園の舗装路に置いた黒いランニングシュ�
 
 右膝にはまだ少し違和感が残っている気もする。靴を替えてからは、走っていてほとんど気にならなくなってきた。
 
+<div class="product-card">
+  <span class="pr-label">PR</span>
+  <div class="product-inner">
+    <a href="https://www.amazon.co.jp/dp/B09N3N5C18?th=1&amp;psc=1&amp;linkCode=ll2&amp;tag=kakifoi-blog-22&amp;linkId=9094fb115f84aa41a51c12a0747aeb35&amp;ref_=as_li_ss_tl" target="_blank" rel="nofollow sponsored noopener" class="product-img-link">
+      <img src="https://m.media-amazon.com/images/I/41shxhOIe6L._AC_SL1100_.jpg" alt="アディダス ギャラクシー6 コアブラック（GW4138）" class="product-img" loading="lazy" />
+    </a>
+    <div class="product-info">
+      <p class="product-name">アディダス ギャラクシー6（GW4138・黒）</p>
+      <p class="product-desc-text">購入時は3,999円。着地が柔らかく、俺の足だと横幅にも少しゆとりがある。普段のジョギングにはちょうどいい一足だった。</p>
+      <div class="btn-group">
+        <a href="https://www.amazon.co.jp/dp/B09N3N5C18?th=1&amp;psc=1&amp;linkCode=ll2&amp;tag=kakifoi-blog-22&amp;linkId=9094fb115f84aa41a51c12a0747aeb35&amp;ref_=as_li_ss_tl" target="_blank" rel="nofollow sponsored noopener" class="btn-amazon">Amazonで見る</a>
+        <a href="https://hb.afl.rakuten.co.jp/hgc/39881198.5dba11f4.39881199.0eb4a102/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FGW4138%2F&amp;link_type=hybrid_url&amp;ut=eyJwYWdlIjoidXJsIiwidHlwZSI6Imh5YnJpZF91cmwiLCJjb2wiOjF9" target="_blank" rel="nofollow sponsored noopener" class="btn-rakuten">楽天で同じ型番を探す</a>
+        <a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3769589&amp;pid=892609898&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%2FGW4138%2F0%2F" target="_blank" rel="nofollow sponsored noopener" class="btn-yahoo"><img src="//ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3769589&pid=892609898" height="1" width="0" border="0">Yahoo!で同じ型番を探す</a>
+      </div>
+    </div>
+  </div>
+</div>
+
 ## 🗓️ 計画どおりなら、今ごろ10km
 
 [6月2日の記事に書いた練習計画](https://kakifoi.net/blog/jogging-restart-2026/)では、11〜12月は「10km通し走・5分/kmを定着させる」。
