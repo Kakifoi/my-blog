@@ -46,7 +46,7 @@ heroImageAlt: '明るい木製デスクに置かれた眼鏡とコンタクト�
 
 もちろん、目の中にレンズを入れる手術にもリスクはある。白内障や眼圧の上昇、感染症、夜間の光の輪やまぶしさなどは、説明を聞いておきたい。取り出せるレンズだからといって、手術前と完全に同じ状態へ戻せる保証があるわけでもない。
 
-参考：[FDA 有水晶体眼内レンズ手術のリスク](https://www.fda.gov/medical-devices/phakic-intraocular-lenses/what-are-risks)
+参考：[PMDA「KSアクアポート」の添付文書（3ページの有害事象）](https://www.pmda.go.jp/PmdaSearch/kikiDetail/ResultDataSetPDF/230228_22600BZX00085000_1_11_01#page=3)
 
 ## 📖 老眼用のレンズも調べてみた
 

@@ -214,7 +214,7 @@ Familiesでは管理者が1Password.comの「People」→家族の名前→役�
 
 現行アプリはiOS 18以降が必要。家族でもログイン情報は一人ずつ。個人のものは「Private」、見せたいものだけ「Shared」に入れる。
 
-公式の案内：[Watchtower](https://support.1password.com/watchtower/) ／ [生成](https://support.1password.com/generate-website-password/) ／ [パスワード履歴](https://support.1password.com/item-history/) ／ [自動入力](https://support.1password.com/ios-autofill/) ／ [Emergency Kit](https://support.1password.com/emergency-kit/) ／ [復旧コード](https://support.1password.com/recovery-codes/) ／ [2要素認証](https://support.1password.com/two-factor-authentication/) ／ [家族の復旧](https://support.1password.com/family-recovery-plan/) ／ [招待と承認](https://support.1password.com/add-remove-family-members/) ／ [iPhoneアプリ](https://1password.com/downloads/ios)
+参照資料：[Watchtower](https://manual.dxable.com/1password/use-watchtower-to-find-account-details-you-need-to-change) ／ [生成](https://1password.com/jp/password-generator) ／ [パスワード履歴](https://manual.dxable.com/1password/view-and-restore-previous-versions-of-items-in-your-team) ／ [自動入力](https://manual.dxable.com/1password/use-1password-to-save-logins-and-sign-in-to-apps-and-websites-on-your-iphone-and-ipad) ／ [Emergency Kit](https://atsoho.com/blog/1password-how-to-use) ／ [復旧コード](https://library.libecity.com/articles/01M526RHGABAE8JGHQ3H035AM3) ／ [2要素認証](https://manual.dxable.com/1password/turn-on-two-factor-authentication-for-your-1password-account) ／ [家族の復旧](https://manual.dxable.com/1password/recover-accounts-for-family-or-team-members) ／ [招待と承認](https://blog.lorentzca.me/i-changed-my-1password-account-to-family-type/) ／ [iPhoneアプリ](https://1password.com/jp/downloads/ios)
 
 <p class="toc-return"><a href="#memo-toc">↑ 設定メモの目次へ戻る</a></p>
 
@@ -340,7 +340,7 @@ Face IDでPCなどにログインするなら、iPhoneの「設定」→「ア�
 
 設定の「アカウントセンター」または「Metaアカウント」のセキュリティ設定から、パスワードと二段階認証を見直す。画面が移行中なので、表示された対象アカウント・プロフィールを確認し、認証アプリの登録・コード入力・バックアップコードの保存まで進める。Metaアカウントへ移行済みの場合、二段階認証はWhatsAppを除く同じMetaアカウント内のプロフィールとデバイス全体に適用される。Instagramだけへの設定とは限らないので、適用先を見てから進める。ほかのSNSも普段使うものから確認する。
 
-公式の案内：[LINEの不正ログイン対策](https://help.line.me/line/smartphone?contentId=20000438&lang=ja) ／ [LINEのパスワード変更](https://help.line.me/line/smartphone?contentId=20000060&lang=ja) ／ [生体認証](https://help.line.me/line/smartphone?contentId=20018577&lang=ja) ／ [端末一覧](https://help.line.me/line/ios/?contentId=20008468&lang=ja) ／ [Xの2要素認証](https://help.x.com/en/managing-your-account/two-factor-authentication) ／ [Metaの画面変更](https://about.fb.com/ja/news/2026/04/meta-account/) ／ [Metaの設定の適用範囲](https://www.meta.com/ja-jp/help/meta-account/1575911950009923/)
+公式の案内：[LINEの不正ログイン対策](https://help.line.me/line/smartphone?contentId=20000438&lang=ja) ／ [LINEのパスワード変更](https://help.line.me/line/smartphone?contentId=20000060&lang=ja) ／ [生体認証](https://help.line.me/line/smartphone?contentId=20018577&lang=ja) ／ [端末一覧](https://help.line.me/line/ios/?contentId=20008468&lang=ja) ／ [Xの2要素認証](https://help.x.com/ja/managing-your-account/two-factor-authentication) ／ [Metaの画面変更](https://about.fb.com/ja/news/2026/04/meta-account/) ／ [Metaの設定の適用範囲](https://www.meta.com/ja-jp/help/meta-account/1575911950009923/)
 
 <p class="toc-return"><a href="#memo-toc">↑ 設定メモの目次へ戻る</a></p>
 

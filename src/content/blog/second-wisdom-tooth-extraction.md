@@ -60,7 +60,11 @@ heroImageAlt: '青空の下に建つ深谷赤十字病院と、正面入口へ�
 
 ただ、歯の状態も違うので、ケアだけで痛みや腫れに差が出たかは分からない。
 
-調べてみると、[水分は普通に飲んでよい](https://www.kentcht.nhs.uk/leaflet/tooth-extraction-after-care/)らしく、そこまで控える必要はなかった。歯磨きも、[抜歯から24時間を過ぎたら傷口を避けて再開する案内](https://www.uclh.nhs.uk/patients-and-visitors/patient-information-pages/dental-extractions-post-operative-instructions)だった。
+あとで読んだ英国のNHSの案内には、抜歯後の最初の3時間は飲食を控え、そのあとは普通に水を飲んでいいと書いてあった。翌日の夕飯は、飲み物にまであんなに気を使わなくてもよかったのかもしれない。
+
+歯磨きについては、[抜歯から24時間を過ぎたら傷口を避けて再開する案内](https://www.shinsaibashi-clover.com/faq/1924.html)もあった。
+
+> **2026年12月17日訂正**　英国の資料にある「最初の3時間」という条件を補いました。今回抜歯を受けた病院の指示とは別のものです。
 
 ## 📝 まとめ
 

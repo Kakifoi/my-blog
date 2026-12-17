@@ -49,7 +49,7 @@ ClaudeAIとのやり取りでは、「Voice Activity Detection（VAD）」とい
 
 切り分け用にまず音質は関係ないので、以前にダイソーで500円で買っていたイヤホンマイクで試してみることにした。
 
-一般的な確認手順は、[Discord公式の音声・ビデオのトラブルシューティング](https://support.discord.com/hc/en-us/articles/360045138471-Discord-Voice-and-Video-Troubleshooting-Guide)にもまとまっている。ここから先は、俺の環境で実際に試した日の記録だ。
+一般的な確認手順は、[Discord公式の音声・ビデオのトラブルシューティング](https://support.discord.com/hc/ja/articles/360045138471-Discord%E3%81%AE%E9%9F%B3%E5%A3%B0-%E3%83%93%E3%83%87%E3%82%AA%E3%81%AE%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0)にもまとまっている。ここから先は、俺の環境で実際に試した日の記録だ。
 
 ## 🎮 5/28、ナイトレインで実戦検証した
 

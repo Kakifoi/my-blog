@@ -30,7 +30,7 @@ heroImageAlt: '木の机に置かれた眼鏡と、カレンダーのアイコ�
 湘南美容クリニックにはヒゲ脱毛で通っている。前に俺が比べた範囲では料金がかなり手頃で、口コミも悪くなかった。投資信託でいうと、eMAXIS Slimを選ぶときの感覚に近い。安い水準を保ってくれると思えると、毎回ほかと料金を比べて乗り換えを考える手間が省ける。そのまま通い続けられる安心感がある。
 
 前にSBCを調べたとき、クリニックの経営を支援する会社が米国のナスダックに上場していて、決算を公開していることも知った。そのときに決算を見た印象もよかったので、相談先を考えるときの安心材料になった。\
-[SBC Medical Group Holdingsの決算資料](https://ir.sbc-holdings.com/second-quarter-2026-financial-results/)
+[SBC Medical Group Holdingsの決算資料](https://ir.sbc-holdings.com/ja/second-quarter-2026-financial-results/)
 
 ICLも、他と比べて料金に大きな差がないなら、俺は新宿近視クリニックでいいかなと思っている。ヒゲ脱毛で使っているMySBCのIDで、そのまますぐ申し込めた。
 

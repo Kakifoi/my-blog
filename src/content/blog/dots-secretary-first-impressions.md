@@ -20,9 +20,9 @@ Dotsでは電話のように音声で話すこともできて、話してみる�
 
 ## 📱 Dotsは話しかけて仕事を頼めるAI
 
-そもそも[Dots](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot)は、ChatGPTで使える自分専用のAIアシスタントだ。スマホのアプリで電話のように話しながら、口頭で用事を頼める。返事のテンポも、俺には人と話している感じに近い。
+そもそも[Dots](https://help.openai.com/ja-jp/articles/20001530-getting-started-with-your-dot)は、ChatGPTで使える自分専用のAIアシスタントだ。スマホのアプリで電話のように話しながら、口頭で用事を頼める。返事のテンポも、俺には人と話している感じに近い。
 
-文字のチャットでもやり取りできるし、調べものや資料作りを頼んでおけば、[こちらがほかのことをしている間も作業を進めてもらえる](https://learn.chatgpt.com/docs/dots/channels)。dot自身がクラウド上のパソコンを持っていて、メールやカレンダーなども、連携してアクセスを許可した範囲で使える。
+文字のチャットでもやり取りできるし、調べものや資料作りを頼んでおけば、[こちらがほかのことをしている間も作業を進めてもらえる](https://help.openai.com/ja-jp/articles/20001530-getting-started-with-your-dot)。dot自身がクラウド上のパソコンを持っていて、メールやカレンダーなども、連携してアクセスを許可した範囲で使える。
 
 ## 🤖 秘書のように使えたら便利そう
 
@@ -62,7 +62,7 @@ Dotsでは電話のように音声で話すこともできて、話してみる�
 
 ![リコのコンピューターに表示されたピンク色のブラウザー画面](/images/dots-rico-computer.jpg)
 
-この仕組みは[dotの公式案内](https://learn.chatgpt.com/docs/dots/computers-and-apps)にも載っている。プロフィールからdotのコンピューターを開いて、画面を確認できるようになっている。
+この仕組みは[dotの公式案内（非公式の日本語訳）](https://codex-docs-ja.nikkie-ftnext.workers.dev/features/dots/computers-and-apps/#_1)にも載っている。プロフィールからdotのコンピューターを開いて、画面を確認できるようになっている。
 
 何かをやってもらったあとに、どうなったかを自分でも確認する使い方はよさそうだと思った。お店の写真が載っているページを開いてもらえば、言葉だけで聞くより分かりやすそうだ。
 
